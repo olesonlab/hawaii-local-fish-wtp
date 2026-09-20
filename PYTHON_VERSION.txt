@@ -1,0 +1,2 @@
+Package validation environment: Python 3.13.5
+The code is written for Python 3.11+.

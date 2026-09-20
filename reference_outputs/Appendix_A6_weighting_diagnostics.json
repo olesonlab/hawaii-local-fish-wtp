@@ -1,0 +1,62 @@
+{
+  "method": "Iterative proportional fitting (raking) to 2019 Hawai\u02bbi adult population margins for binary sex, age (<=34 vs >34), and county; Maui and Moloka\u02bbi survey respondents mapped to Maui County.",
+  "n_full": 359,
+  "n_weighted": 356,
+  "target_counts": {
+    "sex": {
+      "Male": 554053,
+      "Female": 561951
+    },
+    "age": {
+      "<=34": 318869,
+      ">34": 797135
+    },
+    "county": {
+      "Hawaii": 158312,
+      "Honolulu": 769692,
+      "Kauai": 56631,
+      "Maui": 131369
+    }
+  },
+  "target_proportions": {
+    "sex": {
+      "Male": 0.4964614822169096,
+      "Female": 0.5035385177830903
+    },
+    "age": {
+      "<=34": 0.28572388629431433,
+      ">34": 0.7142761137056857
+    },
+    "county": {
+      "Hawaii": 0.1418561223794897,
+      "Honolulu": 0.6896857000512543,
+      "Kauai": 0.05074444177619435,
+      "Maui": 0.11771373579306167
+    }
+  },
+  "achieved_proportions": {
+    "sex": {
+      "Male": 0.49646148221690845,
+      "Female": 0.5035385177830916
+    },
+    "age": {
+      "<=34": 0.2857238862943147,
+      ">34": 0.7142761137056852
+    },
+    "county": {
+      "Hawaii": 0.1418561223794898,
+      "Honolulu": 0.689685700051254,
+      "Kauai": 0.05074444177619438,
+      "Maui": 0.11771373579306182
+    }
+  },
+  "iterations": 9,
+  "weight_min": 0.3508548810267485,
+  "weight_max": 2.542848158517803,
+  "weight_mean": 0.999999999999999,
+  "weight_sd": 0.6521951013203292,
+  "effective_sample_size": 249.76173533996703,
+  "weighted_price_coef": -0.07674538983023786,
+  "unweighted_price_coef_n359": -0.06969597787276219,
+  "max_abs_gradient_weighted": 1.1448727788021529e-07
+}
