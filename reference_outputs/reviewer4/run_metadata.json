@@ -1,0 +1,15 @@
+{
+  "input_sha256": "80ba16a0a469a06622fb38adf5440fbc73b5744366597b6182397c175ff6539f",
+  "N": 359,
+  "T": 6,
+  "J": 3,
+  "screen_draws": 256,
+  "draws": 1024,
+  "check_draws": 2048,
+  "seed": 426,
+  "numpy": "2.4.6",
+  "pandas": "3.0.3",
+  "scipy": "1.17.1",
+  "random_distribution": "independent normal; price fixed negative; Mahimahi reference",
+  "note": "Distribution percentiles are not confidence intervals. Variance boundary tests are nonstandard; no ordinary chi-square LRT reported."
+}

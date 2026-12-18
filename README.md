@@ -2,7 +2,7 @@
 
 **Code and aggregate outputs for the Marine Policy manuscript**: *Consumer willingness to pay for local, sustainable, and fresh pelagic fish in Hawaiʻi: a discrete choice experiment*.
 
-**Version:** manuscript **v16** (consolidated Appendix A; population-weighting sensitivity); this repository is a code-only **release candidate**, not a public respondent-data deposit.
+**Publication version (R2).** The expanded mixed logit analysis in Supplementary Section S9 is documented in [the analysis notes](docs/REVIEWER4_MXL.md). The [aggregate results](reference_outputs/reviewer4/) include the willingness-to-pay distributions and simulation checks for Tables S9–S12. Earlier output filenames retain their original table numbers. No participant-level records are included.
 
 ## Contents
 
@@ -44,5 +44,3 @@ This checks the reported N=359, CL and MXL WTP, two-class LCM shares/BIC, intera
 ## Data, publication and licensing
 
 See `DATA_AVAILABILITY.md` and `docs/DCE_DESIGN_NOTE.md`. Consent permits some de-identified research sharing but does not unambiguously authorize unrestricted public release of individual choices; no respondent-level data are provided here. The code license is **pending author/institution approval**; see `LICENSE.md`.
-
-If you publish the code repository publicly, retain this code-only boundary and review every proposed new file before committing.
